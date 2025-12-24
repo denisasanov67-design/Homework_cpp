@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\C\u002B\u002B\\Homework_ukazateli\\Samostoyatelnaya_rabota\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5037BD2A-4D2F-4B69-96AB-8150B5393FF1}|Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota.vcxproj|C:\\Users\\Admin\\Desktop\\C\u002B\u002B\\Homework_ukazateli\\Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5037BD2A-4D2F-4B69-96AB-8150B5393FF1}|Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota.vcxproj|solutionrelative:Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Samostoyatelnaya_rabota.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\C\u002B\u002B\\Homework_ukazateli\\Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota.cpp",
+              "RelativeDocumentMoniker": "Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\C\u002B\u002B\\Homework_ukazateli\\Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota.cpp*",
+              "RelativeToolTip": "Samostoyatelnaya_rabota\\Samostoyatelnaya_rabota.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-08T15:53:52.646Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+﻿  2Programmer_trol.cpp
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(8,12): error C2734: n: объект const необходимо инициализировать, если он не внешний
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(11,12): error C2131: выражение не определяется константой
+      C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(11,12):
+      сбой вызван чтением переменной вне срока ее существования
+      C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(11,12):
+      см. использование "n"
+  
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(11,15): error C2131: выражение не определяется константой
+      C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(11,15):
+      сбой вызван чтением переменной вне срока ее существования
+      C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(11,15):
+      см. использование "n"
+  
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(14,16): error C3863: тип массива "int [n][n]" является неназначаемым
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(20,24): warning C4552: "<<": результат выражения не используется
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(55,24): error C3863: тип массива "int [n][n]" является неназначаемым
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(60,24): warning C4552: "<<": результат выражения не используется
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(20,12): error C2036: int [n][n]: неизвестный размер
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(20,19): error C2036: int [n][n]: неизвестный размер
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(42,8): error C2036: int [n][n]: неизвестный размер
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(42,15): error C2036: int [n][n]: неизвестный размер
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(60,12): error C2036: int [n][n]: неизвестный размер
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(60,19): error C2036: int [n][n]: неизвестный размер
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(70,8): error C2036: int [n][n]: неизвестный размер
+C:\Users\Admin\Desktop\C++\2Programmer_trol\2Programmer_trol\2Programmer_trol.cpp(70,15): error C2036: int [n][n]: неизвестный размер

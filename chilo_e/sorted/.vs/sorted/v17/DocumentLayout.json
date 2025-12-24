@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\C\u002B\u002B\\chilo_e\\sorted\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7742BE1C-C7FD-4C24-91C5-B9141630BAE1}|sorted\\sorted.vcxproj|C:\\Users\\Admin\\Desktop\\C\u002B\u002B\\chilo_e\\sorted\\sorted\\sorted.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7742BE1C-C7FD-4C24-91C5-B9141630BAE1}|sorted\\sorted.vcxproj|solutionrelative:sorted\\sorted.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sorted.cpp",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\C\u002B\u002B\\chilo_e\\sorted\\sorted\\sorted.cpp",
+              "RelativeDocumentMoniker": "sorted\\sorted.cpp",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\C\u002B\u002B\\chilo_e\\sorted\\sorted\\sorted.cpp",
+              "RelativeToolTip": "sorted\\sorted.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-14T12:38:38.484Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
